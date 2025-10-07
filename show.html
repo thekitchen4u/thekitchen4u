@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>The Kitchen 4U</title>
+    <link rel="stylesheet" href="icons/css/all.css">
+    <link rel="stylesheet" href="common-style.css">
+    <link rel="stylesheet" href="show-style.css">
+    <link rel="shortcut icon" href="source/favicon.png" type="image/x-icon">
+</head>
+<body>
+    <script src="code.js"></script>
+    <script src="show-code.js"></script>
+
+    <div class="banner" id="bnr">
+        <div class="navbar">
+            <img onclick="btn('index.html');" src="source/logo.png" class="logo">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="how.html">How It Works?</a></li>
+                <li><a href="book.html">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="content">
+            <h1 id="head-title"></h1>
+        </div>
+    </div>
+
+    <div class="up" onclick="totop();">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <div class="m1">
+        <div class="t1">
+            <p id="title"></p>
+        </div>
+        <div class="d1">
+            <div>
+                <img onclick="imclk('ima1');" id="ima1">
+                <h2 id="hed1">Straight Kitchen</h2>
+                <span id="pri1">All cabinets along one wall — perfect for small apartments.</span>
+                <br>
+                <button onclick="getquote('hed1');">GET QUOTE</button>
+            </div>
+            <div>
+                <img onclick="imclk('ima2');" id="ima2">
+                <h2 id="hed2">L-Shaped Kitchen</h2>
+                <span id="pri2">Counters on two walls — efficient and open.</span>
+                <br>
+                <button onclick="getquote('hed2');">GET QUOTE</button>
+            </div>
+            <div>
+                <img onclick="imclk('ima3');" id="ima3">
+                <h2 id="hed3">U-Shaped Kitchen</h2>
+                <span id="pri3">Three walls of storage — maximum space and workflow.</span>
+                <br>
+                <button onclick="getquote('hed3');">GET QUOTE</button>
+            </div>
+            <div>
+                <img onclick="imclk('ima4');" id="ima4">
+                <h2 id="hed4">Parallel / Galley</h2>
+                <span id="pri4">Two counters facing each other with walkway.</span>
+                <br>
+                <button onclick="getquote('hed4');">GET QUOTE</button>
+            </div>
+            <div>
+                <img onclick="imclk('ima5');" id="ima5">
+                <h2 id="hed5">Island Kitchen</h2>
+                <span id="pri5">Free-standing island for prep, cooking, or dining.</span>
+                <br>
+                <button onclick="getquote('hed5');">GET QUOTE</button>
+            </div>
+            <div>
+                <img onclick="imclk('ima6');" id="ima6">
+                <h2 id="hed6">Peninsula Kitchen</h2>
+                <span id="pri6">Island attached to wall/counter forming ‘G’ shape.</span>
+                <br>
+                <button onclick="getquote('hed6');">GET QUOTE</button>
+            </div>
+            <!-- <div>
+                <img onclick="imclk('ima7');" id="ima7">
+                <h2 id="hed7">Luxury Living Room With Brown Textured Wallpaper And Metal Hangings</h2>
+                <span id="pri7">₹243,965</span>
+                <button onclick="getquote('hed7');">GET QUOTE</button>
+            </div>
+            <div>
+                <img onclick="imclk('ima8');" id="ima8">
+                <h2 id="hed8">Spacious Living Room With Traditional Touch</h2>
+                <span id="pri8">₹86,039</span>
+                <button onclick="getquote('hed8');">GET QUOTE</button>
+            </div>
+            <div>
+                <img onclick="imclk('ima9');" id="ima9">
+                <h2 id="hed9">Luxury Living Room With Brown Textured Wallpaper And Metal Hangings</h2>
+                <span id="pri9">₹243,965</span>
+                <button onclick="getquote('hed9');">GET QUOTE</button>
+            </div>
+            <div>
+                <img onclick="imclk('ima10');" id="ima10">
+                <h2 id="hed10">Spacious Living Room With Traditional Touch</h2>
+                <span id="pri10">₹86,039</span>
+                <button onclick="getquote('hed10');">GET QUOTE</button>
+            </div> -->
+        </div>
+    </div>
+
+    <div class="m-last">
+        <div class="last">
+            <div>
+                <h1>Your dream kitchen is just a click away</h1>
+                <button onclick="btn('book.html');">GET STARTED<span></span></button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="ftr-m">
+            <div class="ftr-t">
+                <img src="source/logo.png">
+                <ul>
+                    <li><a target="_blank" href="https://api.whatsapp.com/send/?phone=+919820639698&text=Hey There! I am interested in interior designs on website. Can I know more on this?"><i class="fab fa-whatsapp"></i></a></li>
+                    <!-- <li><a target="_blank" href="https://www.facebook.com/profile.php?id=100061907891820"><i class="fab fa-facebook"></i></a></li>
+                    <li><a target="_blank" href="https://www.youtube.com/"><i class="fab fa-youtube"></i></a></li> -->
+                    <li><a target="_blank" href="https://www.instagram.com/the.kitchen.4.u/"><i class="fab fa-instagram"></i></i></a></li>
+                </ul>
+            </div>
+            <div class="ftr-d">
+                <div>
+                    <h3>Products & Services</h3>
+                    <ul>
+                        <li><a href="show.html?topic=kitchen-layouts">Kitchen Layouts</a></li>
+                        <li><a href="show.html?topic=cabinet-finishes">Cabinet Finishes</a></li>
+                        <li><a href="show.html?topic=handles">Handles</a></li>
+                        <li><a href="show.html?topic=kitchen-accessories">Kitchen Accessories</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Locations</h3>
+                    <ul>
+                        <li><a href="https://www.google.com/maps/place/THE+KITCHEN+4U/@19.121758,72.8276368,17z/data=!3m1!4b1!4m6!3m5!1s0x3be7c9de6f4db475:0xb4f0a09b5e72e29e!8m2!3d19.121758!4d72.8302117!16s%2Fg%2F1tjbqmw3?entry=ttu&g_ep=EgoyMDI1MDkyNC4wIKXMDSoASAFQAw%3D%3D" target="_blank">Andheri</a></li>
+                        <li><a href="https://www.google.com/maps/place/THE+KITCHEN+4U/@19.0890788,72.9043999,17z/data=!3m1!4b1!4m6!3m5!1s0x3be7c7004854b22f:0x52a89cb5c1ce9a2f!8m2!3d19.0890788!4d72.9069748!16s%2Fg%2F11x07jd9cb?entry=ttu&g_ep=EgoyMDI1MDkyNC4wIKXMDSoASAFQAw%3D%3D" target="_blank">Ghatkopar</a></li>
+                    </ul>
+                </div><div>
+                    <h3>Explore</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="how.html">How It Works?</a></li>
+                <li><a href="book.html">Contact</a></li>
+                    </ul>
+                </div><div>
+                    <h3>Get in touch</h3>
+                    <ul>
+                        <li>Call us</li>
+                        <a href="tel:9820639698">+91 9820639698</a><br>
+                        <a href="tel:7304847480">+91 7304847480</a><br>
+                        <a href="tel:9820639638">+91 9820639638</a>
+                        <li>Email us</li>
+                        <a href="mailto:k4ughatkopar@gmail.com">k4ughatkopar@gmail.com</a>
+                    </ul>
+                </div>
+            </div>
+            <div class="ftr-b">
+                <p>© 1999 Kitchen4U | All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

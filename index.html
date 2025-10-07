@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>The Kitchen 4U</title>
+    <link rel="stylesheet" href="icons/css/all.css">
+    <link rel="stylesheet" href="common-style.css">
+    <link rel="stylesheet" href="home-style.css">
+    <link rel="shortcut icon" href="source/favicon.png" type="image/x-icon">
+</head>
+<body>
+    <script src="home-code.js"></script>
+    <script src="code.js"></script>
+
+    <div class="banner">
+        <div class="navbar">
+            <img onclick="btn('index.html');" src="source/logo.png" class="logo">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="how.html">How It Works?</a></li>
+                <li><a href="book.html">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="content">
+            <h1>DESIGN. DELIGHT. DINE.</h1>
+            <p>Transform your kitchen into a modern, beautiful space that matches your lifestyle.</p>
+            <div>
+                <button onclick="btn('book.html');"><span></span>GET QUOTE</button>
+                <button onclick="btn('products.html');"><span></span>DESIGN IDEAS</button>
+            </div>
+        </div>
+
+
+    </div>
+
+    <div class="up" onclick="totop();">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <!-- <div class="m1">
+        <div class="t1">
+            <h1>Why choose us?</h1>
+        </div>
+        <div class="d1">
+            <div><img src="source/icons/home-i-1.png"><h3>Best price guarantee</h3></div>
+            <div><img src="source/icons/home-i-2.png"><h3>45 day move-in guarantee</h3></div>
+            <div><img src="source/icons/home-i-3.png"><h3>10 years warranty</h3></div>
+            <div><img src="source/icons/home-i-4.png"><h3>146 quality checks</h3></div>
+        </div>
+    </div> -->
+
+    <!-- <div class="m2">
+        <div class="t2">
+            <h1>One-stop shop for all things home interiors</h1>
+        </div>
+        <div class="d2">
+            <div>
+                <img src="source/home-m2-1.jpg">
+                <h2>Living Room</h2>
+                <p>Get the complete home interior experience with award-winning designers, service partners, and the best brands.</p>
+                <p onclick="btn('show.html?topic=living-room');" class="rd">Let's tell you more →</p>
+            </div>
+            <div>
+                    <img src="source/home-m2-2.jpg">
+                    <h2>Kitchen</h2>
+                    <p>Choose high quality, budget-friendly modular solutions like kitchens, wardrobes, TV units, and more in your favourite colours, sizes, and designs.</p>
+                    <p onclick="btn('show.html?topic=kitchen');" class="rd">Let's tell you more →</p>
+            </div>
+        </div>
+    </div> -->
+
+    <!-- <div class="m3">
+        <div class="d3">
+            <div>
+                <h1>Ensuring a safe experience from design to installation</h1>
+                <p>We're following all protocols to ensure your safety and vaccination drives are underway to ensure our employees are ready to meet you safely.</p>
+                <a href="corona.html"><p class="rd">know more →</p></a>
+            </div>
+            <div>
+                <img src="source/safe.jpg">
+            </div>
+        </div>
+    </div> -->
+
+    <div class="m4">
+        <div class="t4">
+            <h1>Our Achievements</h1>
+        </div>
+        <div class="d4">
+            <div><img src="source/icons/home-i-5.png"><h3>2 homes delivered every hour</h3></div>
+            <div><img src="source/icons/home-i-6.png"><h3>1,500+ expert designers</h3></div>
+            <div><img src="source/icons/home-i-7.png"><h3>2.5 lakh+ catalogue products</h3></div>
+            <div><img src="source/icons/home-i-8.png"><h3>21 cities & 2 countries</h3></div>
+        </div>
+    </div>
+
+    <!-- <div class="m5">
+        <div class="t5">
+            <h1>We'll let our clients do the talking</h1>
+            <p>Here's what they have to say</p>
+        </div>
+        <div class="d5">
+            <div onclick="openvid('source/home-m5-vid1.mp4');">
+                <img src="source/home-m5-img1.jpg">
+                <i>“Hats off to the entire team at Interia. They finished the project ahead of time. They said 45 days but finished it much earlier.”</i>
+                <p>Rohit Paul & Shveta</p>
+                <p class="loc">Modular kitchen, Gurugram</p>
+            </div>
+
+            <div onclick="openvid('source/home-m5-vid2.mp4');">
+                <img src="source/home-m5-img2.jpg">
+                <i>“Our experience with Interia was nice thanks to the project managers. They worked so much on this project, and finished it on time.”</i>
+                <p>Swati & Gaurav</p>
+                <p class="loc">2 BHK, Bangalore</p>
+            </div>
+
+            <div onclick="openvid('source/home-m5-vid3.mp4');">
+                <img src="source/home-m5-img3.jpg">
+                <i>“This house is a part of me.<br>We reached out to Interia and they  designed the house that  we really wanted.”</i>
+                <p>Puja Bhatia</p>
+                <p class="loc">2 BHK, Gurugram</p>
+            </div>
+        </div>
+        <video preload="auto" width="100%" controls id="myvideo" style="visibility: hidden; display: none;">
+            <source type="video/mp4">
+        </video>
+    </div> -->
+
+    <div class="m6">
+        <div class="t6">
+            <h1>Design Home In Just 5 Simple steps</h1>
+        </div>
+         <div class="steps">
+  <div class="step" id="step1" onclick="clk1();">
+    <svg class="circle-svg" viewBox="0 0 100 100">
+      <circle class="bg" cx="50" cy="50" r="45"></circle>
+      <circle class="progress" cx="50" cy="50" r="45"></circle>
+    </svg>
+    <span class="step-num">1</span>
+  </div>
+  <div class="step" id="step2" onclick="clk2();">
+    <svg class="circle-svg" viewBox="0 0 100 100">
+      <circle class="bg" cx="50" cy="50" r="45"></circle>
+      <circle class="progress" cx="50" cy="50" r="45"></circle>
+    </svg>
+    <span class="step-num">2</span>
+  </div>
+  <div class="step" id="step3" onclick="clk3();">
+    <svg class="circle-svg" viewBox="0 0 100 100">
+      <circle class="bg" cx="50" cy="50" r="45"></circle>
+      <circle class="progress" cx="50" cy="50" r="45"></circle>
+    </svg>
+    <span class="step-num">3</span>
+  </div>
+  <div class="step" id="step4" onclick="clk4();">
+    <svg class="circle-svg" viewBox="0 0 100 100">
+      <circle class="bg" cx="50" cy="50" r="45"></circle>
+      <circle class="progress" cx="50" cy="50" r="45"></circle>
+    </svg>
+    <span class="step-num">4</span>
+  </div>
+  <div class="step" id="step5" onclick="clk5();">
+    <svg class="circle-svg" viewBox="0 0 100 100">
+      <circle class="bg" cx="50" cy="50" r="45"></circle>
+      <circle class="progress" cx="50" cy="50" r="45"></circle>
+    </svg>
+    <span class="step-num">5</span>
+  </div>
+</div>
+
+        <div class="d6-2">
+            <h1 id="d6-2-h1">Consultation</h1>
+            <p id="d6-2-p">Measure & discuss your requirements in detail.</p>
+        </div>
+        <div class="d6-3">
+            <div class="slider">
+                <div class="slide">
+                    <!-- adding images -->
+                    <div class="imgs f" id="cls-f">
+                        <img src="source/how-m1-1.jpg">
+                    </div>
+                    <div class="imgs">
+                        <img src="source/how-m1-2.jpg">
+                    </div>
+                    <div class="imgs">
+                        <img src="source/how-m1-3.jpg">
+                    </div>
+                    <div class="imgs">
+                        <img src="source/how-m1-4.jpg">
+                    </div>
+                    <div class="imgs">
+                        <img src="source/how-m1-5.jpg">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+   
+    <div class="m-last">
+        <div class="last">
+            <div>
+                <h1>Your dream kitchen is just a click away</h1>
+                <button onclick="btn('book.html');">GET STARTED<span></span></button>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <div class="ftr-m">
+            <div class="ftr-t">
+                <img src="source/logo.png">
+                <ul>
+                    <li><a target="_blank" href="https://api.whatsapp.com/send/?phone=+919820639698&text=Hey There! I am interested in interior designs on website. Can I know more on this?"><i class="fab fa-whatsapp"></i></a></li>
+                    <!-- <li><a target="_blank" href="https://www.facebook.com/profile.php?id=100061907891820"><i class="fab fa-facebook"></i></a></li>
+                    <li><a target="_blank" href="https://www.youtube.com/"><i class="fab fa-youtube"></i></a></li> -->
+                    <li><a target="_blank" href="https://www.instagram.com/the.kitchen.4.u/"><i class="fab fa-instagram"></i></i></a></li>
+                </ul>
+            </div>
+            <div class="ftr-d">
+                <div>
+                    <h3>Products & Services</h3>
+                    <ul>
+                        <li><a href="show.html?topic=kitchen-layouts">Kitchen Layouts</a></li>
+                        <li><a href="show.html?topic=cabinet-finishes">Cabinet Finishes</a></li>
+                        <li><a href="show.html?topic=handles">Handles</a></li>
+                        <li><a href="show.html?topic=kitchen-accessories">Kitchen Accessories</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Locations</h3>
+                    <ul>
+                        <li><a href="https://www.google.com/maps/place/THE+KITCHEN+4U/@19.121758,72.8276368,17z/data=!3m1!4b1!4m6!3m5!1s0x3be7c9de6f4db475:0xb4f0a09b5e72e29e!8m2!3d19.121758!4d72.8302117!16s%2Fg%2F1tjbqmw3?entry=ttu&g_ep=EgoyMDI1MDkyNC4wIKXMDSoASAFQAw%3D%3D" target="_blank">Andheri</a></li>
+                        <li><a href="https://www.google.com/maps/place/THE+KITCHEN+4U/@19.0890788,72.9043999,17z/data=!3m1!4b1!4m6!3m5!1s0x3be7c7004854b22f:0x52a89cb5c1ce9a2f!8m2!3d19.0890788!4d72.9069748!16s%2Fg%2F11x07jd9cb?entry=ttu&g_ep=EgoyMDI1MDkyNC4wIKXMDSoASAFQAw%3D%3D" target="_blank">Ghatkopar</a></li>
+                    </ul>
+                </div><div>
+                    <h3>Explore</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="how.html">How It Works?</a></li>
+                        <li><a href="book.html">Contact</a></li>
+                    </ul>
+                </div><div>
+                    <h3>Get in touch</h3>
+                    <ul>
+                        <li>Call us</li>
+                        <a href="tel:9820639698">+91 9820639698</a><br>
+                        <a href="tel:7304847480">+91 7304847480</a><br>
+                        <a href="tel:9820639638">+91 9820639638</a>
+                        <li>Email us</li>
+                        <a href="mailto:k4ughatkopar@gmail.com">k4ughatkopar@gmail.com</a>
+                    </ul>
+                </div>
+            </div>
+            <div class="ftr-b">
+                <p>© 1999 Kitchen4U | All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
